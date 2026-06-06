@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --gold: #d4a22a;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-dark bg-white antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-dark text-white px-6 py-3 text-sm tracking-widest uppercase hover:bg-dark-soft transition-colors duration-200 inline-flex items-center gap-2;
+  }
+
+  .btn-gold {
+    @apply bg-gold-500 text-white px-6 py-3 text-sm tracking-widest uppercase hover:bg-gold-600 transition-colors duration-200 inline-flex items-center gap-2;
+  }
+
+  .btn-outline {
+    @apply border border-dark text-dark px-6 py-3 text-sm tracking-widest uppercase hover:bg-dark hover:text-white transition-colors duration-200 inline-flex items-center gap-2;
+  }
+
+  .section-heading {
+    @apply font-serif text-3xl md:text-4xl text-dark;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .product-card {
+    @apply group relative bg-white border border-gray-100 hover:shadow-lg transition-shadow duration-300;
+  }
+
+  .badge-category {
+    @apply text-xs font-sans font-medium tracking-widest uppercase text-gold-600 bg-gold-50 px-2 py-1;
+  }
+}
+
+/* Cart sidebar overlay */
+.cart-overlay {
+  backdrop-filter: blur(2px);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #d4a22a; border-radius: 2px; }
