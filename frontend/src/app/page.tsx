@@ -3,7 +3,7 @@ import HeroSection from "@/components/home/HeroSection";
 import CategoryGrid from "@/components/home/CategoryGrid";
 import FeaturedProducts from "@/components/home/FeaturedProducts";
 import WhyUs from "@/components/home/WhyUs";
-import WhatsAppBanner from "@/components/home/WhatsAppBanner";
+import { WhatsAppBanner } from "@/components/home/WhatsAppBanner";
 
 export default function HomePage() {
   return (

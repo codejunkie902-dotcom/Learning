@@ -69,7 +69,7 @@ async function seed() {
 
   // Seed products
   await Product.deleteMany({});
-  await Product.insertMany(sampleProducts);
+  await Product.create(sampleProducts);
   console.log(`✅ ${sampleProducts.length} sample products seeded`);
 
   await mongoose.disconnect();
